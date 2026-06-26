@@ -12,6 +12,7 @@ while guess_num != quest_num:
         guess_num = int(input(''))
     else:
         print('Ошибка. Ваше число вне диапазона. Укажите число от 1 до 100.')
-
+        guess_num = int(input(''))
+        
 if guess_num == quest_num:
         print('Верно! Вы угадали число!')
